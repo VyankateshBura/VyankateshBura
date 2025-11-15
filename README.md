@@ -4,7 +4,7 @@
 # 👋 Hey, I'm **Vyankatesh Bura**
 ### 🎓 Computer Science Engineer | 💡 ML Developer | 🌐 Full-Stack MERN Developer
 
-📍 Thane, Maharashtra  
+📍 Pune, Maharashtra  
 📧 **buravyankatesh65@gmail.com**  
 🔗 **[LinkedIn](https://www.linkedin.com/in/vyankatesh-bura-528bb6226/)**  
 🔗 **[GitHub](https://github.com/VyankateshBura)**  
